@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solarshield Industries | Ocala, FL</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Georgia, 'Times New Roman', serif; background: #fff; color: #1a1a1a; font-size: 16px; line-height: 1.6; }
+  a { color: inherit; text-decoration: none; }
+  .container { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+
+  .topbar { background: #1a2e40; color: #fff; padding: 10px 20px; text-align: center; font-size: 14px; font-family: Helvetica, Arial, sans-serif; letter-spacing: 0.03em; }
+  .topbar a { color: #90c4d8; }
+
+  .hero { padding: 60px 20px 40px; text-align: center; border-bottom: 3px solid #1a2e40; }
+  .hero h1 { font-size: clamp(2rem, 6vw, 3.4rem); font-weight: 700; color: #1a2e40; line-height: 1.15; letter-spacing: -0.02em; }
+  .hero .tagline { font-size: clamp(1rem, 3vw, 1.2rem); color: #3d6275; margin: 14px 0 10px; font-style: italic; }
+  .hero .desc { font-size: 1rem; color: #555; max-width: 480px; margin: 0 auto 28px; font-family: Helvetica, Arial, sans-serif; }
+  .btn-call { display: inline-block; background: #1a2e40; color: #fff; padding: 16px 40px; font-size: 1.15rem; font-family: Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.05em; }
+  .btn-call:hover { background: #254560; }
+  .hero-img { width: 100%; max-height: 380px; object-fit: cover; display: block; margin-top: 36px; }
+
+  section { padding: 48px 20px; }
+  section:nth-child(even) { background: #f6f8fa; }
+  .section-title { font-size: 1.5rem; color: #1a2e40; border-left: 5px solid #1a2e40; padding-left: 14px; margin-bottom: 28px; font-weight: 700; letter-spacing: -0.01em; }
+
+  .services-grid { display: grid; grid-template-columns: 1fr; gap: 20px; }
+  @media(min-width: 600px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+  .service-block { border: 1px solid #ccd8e0; padding: 22px 20px; }
+  .service-block h3 { font-size: 1rem; font-weight: 700; margin-bottom: 12px; color: #1a2e40; font-family: Helvetica, Arial, sans-serif; text-transform: uppercase; letter-spacing: 0.04em; }
+  .service-block ul { list-style: none; padding: 0; }
+  .service-block ul li { font-size: 0.92rem; color: #444; padding: 4px 0; font-family: Helvetica, Arial, sans-serif; }
+  .service-block ul li::before { content: "— "; color: #3d6275; }
+
+  .why-list { list-style: none; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .why-list li { font-family: Helvetica, Arial, sans-serif; font-size: 0.97rem; color: #333; padding: 14px 16px; border: 1px solid #ccd8e0; background: #fff; }
+  .why-list li::before { content: "✓ "; color: #1a2e40; font-weight: 700; }
+
+  .area-text { font-size: 1.05rem; color: #444; font-family: Helvetica, Arial, sans-serif; }
+
+  .contact-top { margin-bottom: 28px; }
+  .contact-top .btn-call { font-size: 1rem; padding: 14px 36px; }
+  .form-field { display: block; width: 100%; margin-bottom: 14px; padding: 12px 14px; font-size: 1rem; font-family: Helvetica, Arial, sans-serif; border: 1px solid #aaa; background: #fff; color: #1a1a1a; }
+  textarea.form-field { height: 110px; resize: vertical; }
+  .form-submit { background: #1a2e40; color: #fff; padding: 13px 32px; font-size: 1rem; font-family: Helvetica, Arial, sans-serif; font-weight: 700; letter-spacing: 0.04em; border: none; cursor: pointer; width: 100%; }
+  .form-submit:hover { background: #254560; }
+  .email-display { margin-top: 20px; font-family: Helvetica, Arial, sans-serif; font-size: 0.95rem; color: #555; }
+  .email-display a { color: #1a2e40; text-decoration: underline; }
+
+  footer { background: #1a2e40; color: #b8cdd8; padding: 32px 20px; text-align: center; font-family: Helvetica, Arial, sans-serif; font-size: 0.9rem; line-height: 2; }
+  footer strong { color: #fff; font-size: 1rem; display: block; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <strong>Solarshield Industries</strong> &nbsp;|&nbsp; Ocala, FL &nbsp;|&nbsp; <a href="tel:13522375200">352-237-5200</a>
+</div>
+
+<section class="hero">
+  <div class="container">
+    <h1>Solarshield Industries</h1>
+    <p class="tagline">Professional Roofing Services in Ocala, FL</p>
+    <p class="desc">Reliable roofing for homeowners and businesses. Done right, on time.</p>
+    <a href="tel:13522375200" class="btn-call">CALL NOW: 352-237-5200</a>
+    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c" alt="Roofing services" class="hero-img" loading="eager">
+  </div>
+</section>
+
+<section id="services">
+  <div class="container">
+    <h2 class="section-title">Services</h2>
+    <div class="services-grid">
+      <div class="service-block">
+        <h3>Roof Repair</h3>
+        <ul>
+          <li>Leak detection and patching</li>
+          <li>Shingle and flashing repair</li>
+        </ul>
+      </div>
+      <div class="service-block">
+        <h3>Roof Replacement</h3>
+        <ul>
+          <li>Full tear-off and re-roof</li>
+          <li>Residential and commercial</li>
+        </ul>
+      </div>
+      <div class="service-block">
+        <h3>Storm Damage Repair</h3>
+        <ul>
+          <li>Wind and hail damage repair</li>
+          <li>Insurance claim assistance</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why">
+  <div class="container">
+    <h2 class="section-title">Why Choose Us</h2>
+    <ul class="why-list">
+      <li>Licensed &amp; Insured</li>
+      <li>Free Estimates</li>
+      <li>Fast Response</li>
+      <li>Quality Workmanship</li>
+    </ul>
+  </div>
+</section>
+
+<section id="area">
+  <div class="container">
+    <h2 class="section-title">Service Area</h2>
+    <p class="area-text">Serving Ocala, FL and surrounding areas.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-top">
+      <a href="tel:13522375200" class="btn-call">CALL NOW: 352-237-5200</a>
+    </div>
+    <form action="mailto:ssmetalroofing@gmail.com" method="post" enctype="text/plain">
+      <input type="text" name="Name" placeholder="Your Name" class="form-field" required>
+      <input type="tel" name="Phone" placeholder="Your Phone Number" class="form-field" required>
+      <textarea name="Message" placeholder="Your Message" class="form-field"></textarea>
+      <button type="submit" class="form-submit">SEND MESSAGE</button>
+    </form>
+    <p class="email-display">Or email us at: <a href="mailto:ssmetalroofing@gmail.com">ssmetalroofing@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <strong>Solarshield Industries</strong>
+    Ocala, FL<br>
+    Phone: 352-237-5200<br>
+    <a href="mailto:ssmetalroofing@gmail.com" style="color:#90c4d8;">ssmetalroofing@gmail.com</a>
+  </div>
+</footer>
+
+</body>
+</html>
